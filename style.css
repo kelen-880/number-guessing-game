@@ -1,0 +1,56 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #1e90ff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.game-container {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    width: 300px;
+}
+
+input {
+    margin: 10px 0;
+    padding: 8px;
+    width: 80%;
+}
+
+button {
+    padding: 10px 15px;
+    border: none;
+    background: #3333cc;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #000099;
+}
+
+#message {
+    font-size: 18px;
+    margin-top: 10px;
+    font-weight: bold;
+}
+/* Existing code stays the same — just add below it */
+
+@keyframes pop {
+    0% { transform: scale(0.8); opacity: 0.5; }
+    100% { transform: scale(1); opacity: 1; }
+}
+
+.animate {
+    animation: pop 0.3s ease-in-out;
+}
+
+button:active {
+    transform: scale(0.95);
+}
